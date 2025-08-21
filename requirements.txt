@@ -1,0 +1,6 @@
+pandas
+matplotlib
+tabulate
+scipy
+seaborn
+scikit-posthocs
